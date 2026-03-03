@@ -1,0 +1,27 @@
+# ビルド成果物
+build/
+result
+result-*
+
+# Nix / direnv
+.direnv/
+
+# オブジェクトファイル
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+
+# IDE / エディタ
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cache/
+compile_commands.json
+
+# OS
+.DS_Store
+Thumbs.db
